@@ -1,12 +1,32 @@
 # Forex Engine Smart Contract
 
-## Overview
+A decentralized foreign exchange (Forex) simulation smart contract built with Solidity and Foundry.
 
-Forex Engine is a Solidity smart contract that simulates a simple foreign exchange (Forex) trading platform. The contract allows the owner to manage exchange rates for currency pairs and allows users to simulate currency conversions based on those rates.
+This project demonstrates smart contract design, access control, event logging, testing, deployment, and currency conversion logic on Ethereum.
 
-This project was developed using Foundry as a blockchain development capstone project.
+The contract allows an administrator to manage exchange rates for supported currency pairs while users can simulate foreign exchange transactions directly on-chain.
 
----
+## Live Deployment
+
+Network: Sepolia Testnet
+
+Contract Address:
+0xf82B00F5B8Cc4AdB3A4C298DF78Cd1eA302420FA
+
+## Key Features
+
+* Owner-controlled exchange rate management
+* Multi-currency pair support
+* Simulated Forex trading
+* Event emission for transparency and tracking
+* Automated test coverage using Foundry
+* Local deployment using Anvil
+
+## Why This Project Matters
+
+Traditional Forex systems rely on centralized infrastructure to manage exchange rates and transactions.
+
+This project explores how currency conversion logic can be implemented in a decentralized environment using smart contracts, providing transparency, auditability, and automation on the Ethereum blockchain.
 
 ## Features
 
