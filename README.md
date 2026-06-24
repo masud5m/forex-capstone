@@ -11,7 +11,7 @@ The contract allows an administrator to manage exchange rates for supported curr
 Network: Sepolia Testnet
 
 Contract Address:
-0xf82B00F5B8Cc4AdB3A4C298DF78Cd1eA302420FA
+`0xf82B00F5B8Cc4AdB3A4C298DF78Cd1eA302420FA`
 
 ## Key Features
 
